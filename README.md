@@ -6,7 +6,7 @@ This repository hosts the privacy policy for Prose Debug, an iOS/macOS applicati
 
 Prose Debug does not collect any user data. All processing happens locally on your device.
 
-View the full privacy policy at: https://microwaveovens-yay.github.io/prose-debug-privacy/
+View the full privacy policy at: https://prose-debug.github.io/prose-debug-privacy/
 
 ## About
 
